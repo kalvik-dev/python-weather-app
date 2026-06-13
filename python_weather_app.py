@@ -5,7 +5,6 @@ from dotenv import load_dotenv
 load_dotenv()
 # Inorder to use dotenv variables, you need to load dotenv
 
-# api_key='465dd692f6350df0ce63dc2d2cedb036'
 api_key=os.getenv('api_key')
 
 if api_key is None:
